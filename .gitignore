@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# ML/MLOps
+mlruns/
+models/neural/
+models/*.pkl
+reports/*.html
+
+# IDE
+.vscode/
+.idea/

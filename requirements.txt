@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+transformers
+torch
+pandas
+numpy
+mlflow
+evidently
+pytest
+httpx
+scikit-learn
+python-multipart
+streamlit
+altair
+watchdog
